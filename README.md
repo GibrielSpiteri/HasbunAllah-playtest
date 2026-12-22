@@ -12,10 +12,12 @@ An auto-battler about the defence of the Muslim lands during the Mongol invasion
 2. Run `HasbunAllah.exe`.
 3. If Windows says it "protected your PC", click **More info**, then **Run anyway**. The build is not signed.
 
-This is an early playtest: expect rough edges.
+New players begin with **First Stand**, a short campaign of ten waves. This is an early playtest: expect rough edges.
+
+![First Stand](pictures/first-stand.png)
+
+![Merging two squads](pictures/merge.png)
 
 ![The Market](pictures/market.png)
-
-![After a wave](pictures/summary.png)
 
 Made with [Godot Engine](https://godotengine.org). Licences are in the zip.
