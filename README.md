@@ -6,7 +6,7 @@ An auto-battler about the defence of the Muslim lands during the Mongol invasion
 
 ## [Download for Windows](https://github.com/GibrielSpiteri/HasbunAllah-playtest/releases/latest/download/HasbunAllah-playtest.zip)
 
-126 MB, Windows 10 or 11, 64-bit. Nothing to install.
+184 MB, Windows 10 or 11, 64-bit. Nothing to install.
 
 1. Extract the whole zip.
 2. Run `HasbunAllah.exe`.
